@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T19:43:30.076Z",
+ "generatedAt": "2026-12-29T20:33:56.726Z",
  "sites": [
   {
    "slug": "dr365",
@@ -94,9 +94,9 @@
    "label": "Aruba",
    "short": "AW",
    "domain": "visitaruba365.com",
-   "file": "aruba-6d5241cc.json",
-   "sha256": "6d5241cce1019d4e9ad43bc2f3f9a0e0f443c7da7704dadcdcb17f869058a494",
-   "bytes": 284099,
+   "file": "aruba-4bb01349.json",
+   "sha256": "4bb013499084ac7e5227682327d7b576b22256233db2585f080384e96a2c6d90",
+   "bytes": 284802,
    "contentUpdatedAt": "2026-12-03T21:54:45.45185",
    "counts": {
     "guides": 12,
