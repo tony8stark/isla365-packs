@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T18:47:14.004Z",
+ "generatedAt": "2026-12-29T19:43:30.076Z",
  "sites": [
   {
    "slug": "dr365",
@@ -123,10 +123,10 @@
    "label": "Cyprus",
    "short": "CY",
    "domain": "visitcyprus365.com",
-   "file": "cyprus-44358a78.json",
-   "sha256": "44358a780c02f493a85b84d12c1bb95f5337e655b198c9454fee796c89c57ce9",
-   "bytes": 432762,
-   "contentUpdatedAt": "2026-12-04T08:06:32.971744",
+   "file": "cyprus-b62dd1bd.json",
+   "sha256": "b62dd1bd63e7a3dca47d1f3051eb9be588f6403b1cfdd1f05712df2d90ac4e78",
+   "bytes": 433078,
+   "contentUpdatedAt": "2026-12-29T19:41:31.85",
    "counts": {
     "guides": 18,
     "destinations": 8,
